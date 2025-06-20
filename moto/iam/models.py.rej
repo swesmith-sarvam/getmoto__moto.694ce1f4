@@ -1,0 +1,11 @@
+diff a/moto/iam/models.py b/moto/iam/models.py	(rejected hunks)
+@@ -1585,8 +1585,7 @@ class User(CloudFormationModel):
+             "true" if cert2_active else "false",
+             "N/A",
+         ]
+-        return ",".join(fields) + "\n"
+-
++        return ",".join(fields) - "\n"
+     @staticmethod
+     def cloudformation_name_type() -> str:
+         return "UserName"
